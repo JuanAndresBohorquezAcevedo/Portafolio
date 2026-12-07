@@ -1,36 +1,28 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio personal de desarrollador web Full Stack.">
-    <title>Portafolio Juan Andres Bohórquez Acevedo</title>
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-        rel="stylesheet"
-    >
+    <meta name="description" content="Portafolio de Juan Andrés Bohórquez Acevedo – Desarrollador Web Full Stack Junior. Experiencias digitales funcionales y centradas en el usuario.">
+    <title>Juan Andrés Bohórquez | Full Stack Developer</title>
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap"
-        rel="stylesheet"
-    >
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
     <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
         <div class="container">
-            <button
-                class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#navbarContent"
-                aria-controls="navbarContent"
-                aria-expanded="false"
-                aria-label="Abrir navegación"
-            >
+            <a class="navbar-brand" href="#inicio">
+                <img src="logo.jpg" alt="Logo Juan Andrés Bohórquez" class="brand-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                aria-controls="navbarContent" aria-expanded="false" aria-label="Abrir navegación">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarContent">
@@ -42,6 +34,9 @@
                         <a class="nav-link" href="#habilidades">Habilidades</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link" href="#experiencia">Experiencia</a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link" href="#proyectos">Proyectos</a>
                     </li>
                     <li class="nav-item">
@@ -51,137 +46,359 @@
             </div>
         </div>
     </nav>
-<header id="inicio" class="hero-section">
-    <div class="hero-glow"></div>
-    <div class="container position-relative">
-        <div class="row align-items-center justify-content-center">
-            <div class="col-lg-9 text-center">
-                <div class="availability mx-auto">
-                    <span class="availability-dot"></span>
-                    Disponible para oportunidades laborales
+
+    <header id="inicio" class="hero-section">
+        <div class="hero-glow"></div>
+        <div class="hero-glow-accent"></div>
+        <div class="container position-relative">
+            <div class="row align-items-center justify-content-center">
+                <div class="col-lg-9 text-center">
+                    <h1 class="hero-title">
+                        Juan Andrés Bohórquez
+                        <span class="gradient-text">Full Stack Developer</span>
+                    </h1>
+                    <p class="hero-description mx-auto">
+                        Soy una persona curiosa, responsable y comprometida con el aprendizaje continuo. Me gusta enfrentar nuevos retos, resolver problemas y adquirir conocimientos que me permitan crecer tanto personal como profesionalmente. Valoro el trabajo en equipo, la creatividad y la mejora constante.
+                    </p>
+                    <div class="hero-actions justify-content-center">
+                        <a href="#proyectos" class="btn btn-primary-custom">
+                            Explorar proyectos
+                        </a>
+                        <a href="CV Juan Andres Bohórquez Acevedo.pdf" class="btn btn-outline-custom" download="CV-Juan-Andres-Bohorquez.pdf">
+                            Descargar CV
+                        </a>
+                    </div>
+                    <div class="hero-socials justify-content-center">
+                        <a href="https://github.com/JuanAndresBohorquezAcevedo" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="bi bi-github"></i> GitHub
+                        </a>
+                        <span class="separator">·</span>
+                        <a href="https://www.linkedin.com/in/juan-andr%C3%A9s-boh%C3%B3rquez-acevedo-dev/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin"></i> LinkedIn
+                        </a>
+                        <span class="separator">·</span>
+                        <a href="mailto:jbohorquezacevedo@gmail.com" aria-label="Email">
+                            <i class="bi bi-envelope"></i> Email
+                        </a>
+                    </div>
                 </div>
-                <p class="hero-intro">HOLA, SOY</p>
-                <h1 class="hero-title">
-                    Juan Andres Bohórquez
-                    <span class="gradient-text">Full Stack Developer</span>
-                </h1>
-                <!-- Descripcion pendiente a agregar, debo plantear un texto descriptivo y breve sobre mi -->
-                <p class="hero-description mx-auto">
-                    Descripción.
-                </p>
-                <div class="hero-actions justify-content-center">
-                    <a href="#proyectos" class="btn btn-primary-custom">
-                        Explorar proyectos
-                    </a>
-                    <a href="CVPrueba Juan Andres Bohorquez Acevedo.pdf"
-                    class="btn btn-outline-custom" download>
-                    Descargar CV
-                </a>
             </div>
-            <div class="hero-socials justify-content-center">
-                <a href="https://github.com/JuanAndresBohorquezAcevedo"
-                target="_blank" rel="noopener noreferrer">
-                GitHub
-            </a>
-            <span>/</span>
-            <a
-                href="https://www.linkedin.com/in/juan-andr%C3%A9s-boh%C3%B3rquez-acevedo-dev/"
-                target="_blank" rel="noopener noreferrer">
-                LinkedIn
-            </a>
-            <span>/</span>
-            <a
-                href="mailto:jbohorquezacevedo@gmail.com">
-                Email
-            </a>
         </div>
-    </div>
-</div>
-</div>
-</header>
-<section id="habilidades" class="section-padding alternate-section">
-    <div class="container">
-        <div class="section-heading">
-            <h2>
-                Habilidades y
-                <span class="gradient-text">herramientas</span>
-            </h2>
-        </div>
-        <div class="row g-4">
-            <!-- Agregar iconos en lugar de texto para los items -->
+    </header>
+
+    <section id="habilidades" class="section-padding alternate-section">
+        <div class="container">
+            <div class="section-heading">
+                <h2>
+                    Habilidades y
+                    <span class="gradient-text">herramientas</span>
+                </h2>
+            </div>
+            <div class="row g-4">
                 <div class="col-md-6 col-lg-4">
                     <div class="skill-card">
+                        <div class="skill-icon frontend">
+                            <i class="bi bi-layout-text-window"></i>
+                        </div>
                         <h3>Frontend</h3>
                         <div class="skill-tags">
-                            <span>HTML5</span>
-                            <span>CSS3</span>
-                            <span>JavaScript</span>
-                            <span>Bootstrap</span>
+                            <span class="skill-item">
+                                <i class="bi bi-filetype-html"></i> HTML5
+                            </span>
+                            <span class="skill-item">
+                                <i class="bi bi-filetype-css"></i> CSS3
+                            </span>
+                            <span class="skill-item">
+                                <i class="bi bi-filetype-js"></i> JavaScript
+                            </span>
+                            <span class="skill-item">
+                                <i class="bi bi-bootstrap"></i> Bootstrap
+                            </span>
                         </div>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-4">
                     <div class="skill-card">
-                        <h3>Backend</h3>
+                        <div class="skill-icon backend">
+                            <i class="bi bi-server"></i>
+                        </div>
+                        <h3>Backend & Datos</h3>
                         <div class="skill-tags">
-                            <span>Java</span>
+                            <span class="skill-item">
+                                <i class="bi bi-cup-hot"></i> Java
+                            </span>
+                            <span class="skill-item">
+                                <i class="bi bi-flower2"></i> Spring Boot
+                            </span>
+                            <span class="skill-item">
+                                <i class="bi bi-database"></i> MySQL
+                            </span>
+                            <span class="skill-item">
+                                <i class="bi bi-database-fill"></i> PostgreSQL
+                            </span>
                         </div>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-4">
                     <div class="skill-card">
-                        <h3>Bases de datos</h3>
-                        <div class="skill-tags">
-                            <span>MySQL</span>
+                        <div class="skill-icon tools">
+                            <i class="bi bi-tools"></i>
                         </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="skill-card">
                         <h3>Herramientas</h3>
                         <div class="skill-tags">
-                            <span>Git</span>
-                            <span>GitHub</span>
-                            <span>VS Code</span>
-                            <span>IntelliJ</span>
-                            <span>Figma</span>
-                            <span>Trello</span>
+                            <span class="skill-item">
+                                <i class="bi bi-git"></i> Git
+                            </span>
+                            <span class="skill-item">
+                                <i class="bi bi-github"></i> GitHub
+                            </span>
+                            <span class="skill-item">
+                                <i class="bi bi-code-slash"></i> VS Code
+                            </span>
+                            <span class="skill-item">
+                                <i class="bi bi-braces"></i> IntelliJ
+                            </span>
+                            <span class="skill-item">
+                                <i class="bi bi-palette"></i> Figma
+                            </span>
+                            <span class="skill-item">
+                                <i class="bi bi-kanban"></i> Trello
+                            </span>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+    <section class="tools-marquee-section" aria-label="Tecnologías y herramientas">
+        <div class="tools-marquee" aria-hidden="true">
+            <div class="tools-track">
+                <div class="tools-group">
+                    <div class="tool-logo" title="HTML5">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5">
+                        <span>HTML5</span>
+                    </div>
+                    <div class="tool-logo" title="CSS3">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3">
+                        <span>CSS3</span>
+                    </div>
+                    <div class="tool-logo" title="JavaScript">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="tool-logo" title="Bootstrap">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap">
+                        <span>Bootstrap</span>
+                    </div>
+                    <div class="tool-logo" title="Java">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java">
+                        <span>Java</span>
+                    </div>
+                    <div class="tool-logo" title="Spring Boot">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring">
+                        <span>Spring</span>
+                    </div>
+                    <div class="tool-logo" title="MySQL">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL">
+                        <span>MySQL</span>
+                    </div>
+                    <div class="tool-logo" title="PostgreSQL">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">
+                        <span>PostgreSQL</span>
+                    </div>
+                    <div class="tool-logo" title="Git">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git">
+                        <span>Git</span>
+                    </div>
+                    <div class="tool-logo" title="GitHub">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub">
+                        <span>GitHub</span>
+                    </div>
+                    <div class="tool-logo" title="VS Code">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code">
+                        <span>VS Code</span>
+                    </div>
+                    <div class="tool-logo" title="IntelliJ">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" alt="IntelliJ">
+                        <span>IntelliJ</span>
+                    </div>
+                    <div class="tool-logo" title="Figma">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma">
+                        <span>Figma</span>
+                    </div>
+                    <div class="tool-logo" title="Trello">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" alt="Trello">
+                        <span>Trello</span>
+                    </div>
+                </div>
+                <div class="tools-group" aria-hidden="true">
+                    <div class="tool-logo" title="HTML5">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="">
+                        <span>HTML5</span>
+                    </div>
+                    <div class="tool-logo" title="CSS3">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="">
+                        <span>CSS3</span>
+                    </div>
+                    <div class="tool-logo" title="JavaScript">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="">
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="tool-logo" title="Bootstrap">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="">
+                        <span>Bootstrap</span>
+                    </div>
+                    <div class="tool-logo" title="Java">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="">
+                        <span>Java</span>
+                    </div>
+                    <div class="tool-logo" title="Spring Boot">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="">
+                        <span>Spring</span>
+                    </div>
+                    <div class="tool-logo" title="MySQL">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="">
+                        <span>MySQL</span>
+                    </div>
+                    <div class="tool-logo" title="PostgreSQL">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="">
+                        <span>PostgreSQL</span>
+                    </div>
+                    <div class="tool-logo" title="Git">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="">
+                        <span>Git</span>
+                    </div>
+                    <div class="tool-logo" title="GitHub">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="">
+                        <span>GitHub</span>
+                    </div>
+                    <div class="tool-logo" title="VS Code">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="">
+                        <span>VS Code</span>
+                    </div>
+                    <div class="tool-logo" title="IntelliJ">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" alt="">
+                        <span>IntelliJ</span>
+                    </div>
+                    <div class="tool-logo" title="Figma">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="">
+                        <span>Figma</span>
+                    </div>
+                    <div class="tool-logo" title="Trello">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" alt="">
+                        <span>Trello</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experiencia" class="section-padding alternate-section">
+        <div class="container">
+            <div class="section-heading">
+                <h2>
+                    Experiencia
+                    <span class="gradient-text">laboral</span>
+                </h2>
+                <p>Experiencia práctica y proyectos colaborativos.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <div class="timeline-content">
+                        <span class="timeline-date">PROYECTO GRUPAL · SEP 2026 – DIC 2026</span>
+                        <h3>E-commerce de tecnología</h3>
+                        <p class="timeline-place">Bootcamp Generation Colombia</p>
+                        <ul class="experience-list">
+                            <li>Contribuí al desarrollo de una plataforma de comercio electrónico orientada a la exploración y consulta de celulares y productos tecnológicos, implementando interfaces y funcionalidades con HTML5, CSS3, JavaScript y Bootstrap.</li>
+                            <li>Implementé componentes de interfaz responsivos y funcionalidades de navegación, catálogo de productos y formulario de contacto, facilitando la experiencia de usuario y la consulta de productos.</li>
+                            <li>Gestioné cambios y actualizaciones del código mediante Git y GitHub, facilitando la integración de funcionalidades y el trabajo colaborativo entre los integrantes del equipo.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <div class="timeline-content">
+                        <span class="timeline-date">PRÁCTICA · MAY 2022 – OCT 2022</span>
+                        <h3>Practicante en Ingeniería de Sistemas</h3>
+                        <p class="timeline-place">Outsourcing S.A, Bogotá, Colombia</p>
+                        <ul class="experience-list">
+                            <li>Gestioné la actualización y modificación de registros en bases de datos MySQL, garantizando la consistencia de la información y el cumplimiento de los requerimientos internos de la empresa.</li>
+                            <li>Atendí y gestioné solicitudes de modificación de datos de clientes, contribuyendo a la precisión de la información y al cumplimiento de los tiempos de respuesta establecidos.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="proyectos" class="section-padding">
         <div class="container">
             <div class="section-heading">
                 <h2>
-                    Ideas convertidas en
-                    <span class="gradient-text">experiencias</span>
+                    <span class="gradient-text">Proyectos</span>
                 </h2>
             </div>
             <div class="row g-4">
-                <!-- Ire agregando proyectos a medida que tenga proyectos relevantes -->
                 <div class="col-lg-6">
                     <article class="project-card">
+                        <div class="project-preview preview-ecommerce">
+                            <div class="preview-content">
+                                <i class="bi bi-cart3"></i>
+                                <span>Tcnocenter E-commerce</span>
+                            </div>
+                        </div>
                         <div class="project-body">
-                            <h3>Plataforma de <span>Aprendizaje</span></h3>
+                            <h3>Tcnocenter <span>E-commerce</span></h3>
                             <p>
-                                Plataforma digital diseñada para facilitar el
-                                aprendizaje, organizar conocimientos y permitir
-                                que los usuarios consulten contenidos educativos.
+                                Frontend de una tienda de tecnología orientada a la exploración y consulta de
+                                celulares. Incluye catálogo, filtros, navegación
+                                responsiva y formulario de contacto. Proyecto grupal del bootcamp Generation Colombia.
                             </p>
                             <div class="skill-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Bootstrap</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://lauragarciaangel.github.io/Tcnocenter-frontend/" target="_blank" rel="noopener noreferrer" class="btn btn-project-primary">
+                                    <i class="bi bi-box-arrow-up-right"></i> Ver proyecto
+                                </a>
+                                <a href="https://github.com/LauraGarciaAngel/Tcnocenter-frontend" target="_blank" rel="noopener noreferrer" class="btn btn-project-outline">
+                                    <i class="bi bi-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-lg-6">
+                    <article class="project-card">
+                        <div class="project-preview preview-tasks">
+                            <div class="preview-content">
+                                <i class="bi bi-check2-square"></i>
+                                <span>Planificador de Tareas</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3>Planificador de <span>Tareas</span></h3>
+                            <p>
+                                Aplicación web para organizar y gestionar tareas diarias. Permite crear tareas con
+                                título, descripción, fecha de entrega, prioridad y categoría; marcarlas como
+                                completadas y eliminarlas de forma sencilla e intuitiva.
+                            </p>
+                            <div class="skill-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
                                 <span>JavaScript</span>
                             </div>
                             <div class="project-links">
-                                <a href="#" class="text-link">
-                                    Ver proyecto →
+                                <a href="https://juanandresbohorquezacevedo.github.io/PlanificadorTareas/" target="_blank" rel="noopener noreferrer" class="btn btn-project-primary">
+                                    <i class="bi bi-box-arrow-up-right"></i> Ver proyecto
                                 </a>
-                                <a href="#" class="text-link">
-                                    GitHub →
+                                <a href="https://github.com/JuanAndresBohorquezAcevedo/PlanificadorTareas" target="_blank" rel="noopener noreferrer" class="btn btn-project-outline">
+                                    <i class="bi bi-github"></i> GitHub
                                 </a>
                             </div>
                         </div>
@@ -190,65 +407,67 @@
             </div>
         </div>
     </section>
+
     <section id="formacion" class="section-padding alternate-section">
-        <!-- Agregare el bootcamp al finalizarlo, deberia agregar fecha de ingreso y egreso? -->
         <div class="container">
             <div class="section-heading">
                 <h2>
                     Formación y
                     <span class="gradient-text">crecimiento</span>
                 </h2>
-                <p>
-                    Mi proceso de aprendizaje y desarrollo profesional.
-                </p>
+                <p>Mi proceso de aprendizaje y desarrollo profesional.</p>
             </div>
             <div class="timeline">
                 <div class="timeline-item">
                     <span class="timeline-dot"></span>
                     <div class="timeline-content">
-                        <span class="timeline-date">FORMACIÓN ACADÉMICA</span>
-                        <h3>Ingeniería de Sistemas</h3>
-                        <p class="timeline-place">
-                            Universidad Cooperativa de Colombia
-                        </p>
+                        <span class="timeline-date">BOOTCAMP · SEP 2026 – DIC 2026</span>
+                        <h3>Desarrollador Web Full-Stack Junior</h3>
+                        <p class="timeline-place">Generation Colombia</p>
                         <p>
-                            Formación en fundamentos de programación,
-                            pensamiento computacional, sistemas de información
-                            y desarrollo de soluciones tecnológicas.
+                            Formación intensiva en desarrollo web full stack, trabajo colaborativo y
+                            desarrollo de proyectos reales orientados a la industria.
                         </p>
                     </div>
                 </div>
                 <div class="timeline-item">
                     <span class="timeline-dot"></span>
                     <div class="timeline-content">
-                        <span class="timeline-date">APRENDIZAJE TÉCNICO</span>
-                        <h3>Tecnología en Desarrollo y Administración de Aplicaciones Informáticas</h3>
-                        <p class="timeline-place">
-                            Universidad Cooperativa de Colombia
-                        </p>
+                        <span class="timeline-date">FORMACIÓN ACADÉMICA · MAR 2022 – NOV 2025</span>
+                        <h3>Ingeniero de Sistemas</h3>
+                        <p class="timeline-place">Universidad Cooperativa de Colombia</p>
                         <p>
-                            Aprendizaje y práctica de tecnologías para el
-                            desarrollo frontend, backend, bases de datos
-                            y control de versiones.
+                            Formación en fundamentos de programación, pensamiento computacional,
+                            sistemas de información y desarrollo de soluciones tecnológicas.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <div class="timeline-content">
+                        <span class="timeline-date">APRENDIZAJE TÉCNICO · MAR 2020 – NOV 2021</span>
+                        <h3>Técnico en Desarrollo y Administración de Aplicaciones Informáticas</h3>
+                        <p class="timeline-place">Universidad Cooperativa de Colombia</p>
+                        <p>
+                            Aprendizaje y práctica de tecnologías para el desarrollo frontend,
+                            backend, bases de datos y control de versiones.
                         </p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+
     <footer class="custom-footer">
-        <!-- no se si deberia agregar algo más al footer, o si seria mejor retirarlo debido a lo poco que aporta -->
         <div class="container">
-            <div class="d-flex flex-column flex-md-row
-                justify-content-between align-items-center gap-3">
-                <p>
-                    © 2026 Juan Andres Bohórquez Acevedo Todos los derechos reservados.
-                </p>
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+                <p>© 2026 Juan Andrés Bohórquez Acevedo. Todos los derechos reservados.</p>
             </div>
         </div>
     </footer>
-    <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
-    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="carousel.js"></script>
 </body>
+
 </html>
