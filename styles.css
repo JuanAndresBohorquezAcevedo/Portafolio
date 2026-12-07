@@ -101,13 +101,13 @@ section {
     box-shadow: 0 4px 30px rgba(247, 57, 192, 0.25);
 }
 
-.navbar-brand {
+.custom-navbar .navbar-brand {
     display: flex;
     align-items: center;
     gap: 12px;
     font-family: 'Poppins', sans-serif;
     font-weight: 700;
-    color: var(--color-text) !important;
+    color: var(--color-text);
     text-decoration: none;
 }
 
@@ -122,7 +122,7 @@ section {
     transition: opacity 0.25s, filter 0.25s;
 }
 
-.navbar-brand:hover .brand-logo {
+.custom-navbar .navbar-brand:hover .brand-logo {
     opacity: 1;
     filter: drop-shadow(0 0 8px rgba(9, 236, 254, 0.45));
 }
@@ -147,15 +147,15 @@ section {
     gap: 8px;
 }
 
-.custom-navbar .nav-link {
+.custom-navbar .navbar-nav .nav-link {
     color: var(--color-text-secondary);
     font-weight: 500;
-    padding: 8px 14px !important;
+    padding: 8px 14px;
     border-radius: 6px;
     transition: color 0.25s, background-color 0.25s, text-shadow 0.25s;
 }
 
-.custom-navbar .nav-link:hover {
+.custom-navbar .navbar-nav .nav-link:hover {
     color: var(--color-accent);
     background-color: rgba(9, 236, 254, 0.1);
     text-shadow: 0 0 10px rgba(9, 236, 254, 0.6);
@@ -245,7 +245,9 @@ section {
 }
 
 .hero-title .gradient-text {
+    display: block;
     font-size: 2.6rem;
+    margin-top: 0.15em;
 }
 
 .hero-description {
@@ -263,8 +265,8 @@ section {
     flex-wrap: wrap;
 }
 
-.btn-primary-custom,
-.btn-outline-custom {
+a.btn-primary-custom,
+a.btn-outline-custom {
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -274,30 +276,31 @@ section {
     font-weight: 600;
     font-size: 1rem;
     transition: all 0.3s ease;
+    text-decoration: none;
 }
 
-.btn-primary-custom {
+a.btn-primary-custom {
     background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
-    color: #FFFFFF !important;
+    color: #FFFFFF;
     border: none;
     box-shadow: 0 0 25px rgba(247, 57, 192, 0.45);
 }
 
-.btn-primary-custom:hover {
-    color: #FFFFFF !important;
+a.btn-primary-custom:hover {
+    color: #FFFFFF;
     transform: translateY(-2px);
     box-shadow: 0 0 35px rgba(247, 57, 192, 0.7);
 }
 
-.btn-outline-custom {
+a.btn-outline-custom {
     border: 2px solid var(--color-accent);
-    color: var(--color-accent) !important;
+    color: var(--color-accent);
     background: rgba(9, 236, 254, 0.08);
 }
 
-.btn-outline-custom:hover {
+a.btn-outline-custom:hover {
     border-color: var(--color-accent-soft);
-    color: #0B0218 !important;
+    color: #0B0218;
     background-color: var(--color-accent);
     box-shadow: 0 0 25px rgba(9, 236, 254, 0.5);
 }
@@ -563,7 +566,7 @@ section {
     margin-top: 4px;
 }
 
-.btn-project-primary {
+a.btn-project-primary {
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -572,19 +575,19 @@ section {
     font-weight: 600;
     font-size: 0.9rem;
     background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
-    color: #FFFFFF !important;
+    color: #FFFFFF;
     border: none;
     transition: all 0.25s;
     box-shadow: 0 0 15px rgba(247, 57, 192, 0.35);
 }
 
-.btn-project-primary:hover {
-    color: #FFFFFF !important;
+a.btn-project-primary:hover {
+    color: #FFFFFF;
     box-shadow: 0 0 25px rgba(247, 57, 192, 0.6);
     transform: translateY(-1px);
 }
 
-.btn-project-outline {
+a.btn-project-outline {
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -593,14 +596,14 @@ section {
     font-weight: 600;
     font-size: 0.9rem;
     border: 2px solid var(--color-accent);
-    color: var(--color-accent) !important;
+    color: var(--color-accent);
     background: rgba(9, 236, 254, 0.08);
     transition: all 0.25s;
 }
 
-.btn-project-outline:hover {
+a.btn-project-outline:hover {
     background: var(--color-accent);
-    color: #0B0218 !important;
+    color: #0B0218;
     box-shadow: 0 0 20px rgba(9, 236, 254, 0.45);
 }
 
@@ -822,8 +825,8 @@ section {
         flex-direction: column;
     }
 
-    .btn-project-primary,
-    .btn-project-outline {
+    a.btn-project-primary,
+    a.btn-project-outline {
         width: 100%;
         justify-content: center;
     }
